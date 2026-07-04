@@ -15,8 +15,7 @@
 
 ## Deskripsi Program
 
-Program ini adalah aplikasi manajemen kos-kosan berbasis konsol (CLI) 
-menggunakan bahasa pemrograman Java. Program dapat digunakan untuk:
+Program ini adalah aplikasi manajemen kos-kosan menggunakan bahasa pemrograman Java. Program dapat digunakan untuk:
 
 - Menambah data kamar kos (Standar, VIP, Deluxe)
 - Melihat daftar seluruh kamar beserta statusnya
